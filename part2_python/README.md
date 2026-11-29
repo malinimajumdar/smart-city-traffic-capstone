@@ -19,7 +19,7 @@ feature engineering, visualisation and a command-line application.
 ### Project Structure
 
 ```text
-capstone_part2/
+part2_python/
 ├── pipeline.py
 ├── feature_engineering.py
 ├── visualizations.py
@@ -54,11 +54,11 @@ pip install pandas numpy matplotlib
 
 ### Running the Project
 
-Run the following commands from inside the `capstone_part2` directory. If starting from the main GitHub repository root, first execute `cd capstone_part2`.
+Run the following commands from inside the `part2_python` directory. If starting from the main GitHub repository root, first execute `cd part2_python`.
 
 **Task 1: Data Cleaning**
 
-Place the original `Metro_Interstate_Traffic_Volume.csv` file inside the `capstone_part2` directory before running the data cleaning pipeline. The raw dataset is not included in this repository and must be supplied separately.
+Place the original `Metro_Interstate_Traffic_Volume.csv` file inside the `part2_python` directory before running the data cleaning pipeline. The raw dataset is not included in this repository and must be supplied separately.
 
 ```bash
 python pipeline.py --input Metro_Interstate_Traffic_Volume.csv --output data/processed/traffic_clean.csv --log logs/pipeline.log
