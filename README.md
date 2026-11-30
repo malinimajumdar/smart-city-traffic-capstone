@@ -82,13 +82,15 @@ smart-city-traffic-capstone/
 │     │    └──02_weekday_vs_weekend.png
 │     │    └──03_traffic_by_weather.png
 │     │    └──04_temperature_vs_traffic.png
-│   └── logs/
+│   ├── notebooks/
+│   │      └── NUS_Capstone_Part2.ipynb
+│   ├── logs/
 │     │    └──cli_app.log
 │     │    └──feature_engineering.log
 │     │    └──feature_engineering_debug.log
 │     │    └──pipeline.log
 │     │    └──visualisation.log
-└── part3_machine_learning/
+├── part3_machine_learning/
 │    ├── README.md
 │    ├── README_Part3_Integration.md
 │    ├── Responsible_AI_report.pdf
@@ -122,7 +124,7 @@ smart-city-traffic-capstone/
 │    ├── evidence/
 │    │   ├── task6_evidence_validation.csv
 │    │   └── task6_evidence_validation.json
-│    ├── integration/                       # Five exported integration evidence files
+│    ├── integration/                       # Six exported integration evidence files
 │    │   ├── part3_integration_scenario_results.csv
 │    │   ├── part3_rf_v1_shap_contributions_corrected.csv
 │    │   ├── part3_integration_audit.json
@@ -130,8 +132,7 @@ smart-city-traffic-capstone/
 │    │   └── mlops_integration_evidence/
 │            ├── rf_v1_monitoring_verified.csv
 │            └── rf_v1_v2_mlflow_provenance.csv
-├──reports/
-└── Final_Capstone_Report.pdf              # Final capstone report pending
+└── Final_Capstone_Report.pdf              # Final capstone report
 
 ```
 
