@@ -40,8 +40,12 @@ part2_python/
 │   ├── feature_engineering_debug.log
 │   ├── visualisation.log
 │   └── cli_app.log
+├── notebooks/
+│   └── NUS_Capstone_Part2.ipynb
+├── .gitignore
 ├── TASK4_REPORT.md
-└── README.md
+├── README.md
+└── METHODOLOGY_AND_FINDINGS.md
 ```
 
 ### Python Dependencies
@@ -159,13 +163,14 @@ The processing sequence is:
 3. Produce four Matplotlib visualisations.
 4. Run the CLI application against the processed dataset.
 
-Generated logs and figures provide evidence of successful execution.
+Generated logs and figures provide evidence of successful execution. The original [Part 2 development notebook](notebooks/NUS_Capstone_Part2.ipynb) is provided as a supplementary artefact for development and execution reference. 
 
 ### Documentation
 
 - `TASK4_REPORT.md`: CLI implementation, testing and findings.
 - `README.md`: Project structure, execution and logging guidance.
-
+- `METHODOLOGY_AND_FINDINGS.md`: Methodology and Finding are mentioned.
+- 
 ### Submission Notes
 
 The repository contains the Python scripts, CLI application,
