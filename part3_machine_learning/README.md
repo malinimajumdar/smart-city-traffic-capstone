@@ -55,6 +55,10 @@ Task 4 records six historical experiment results in MLflow; those runs are **ret
 
 For reproducibility, preserve both MLflow tracking metadata **and** associated artifacts. The SQLite database alone may not preserve separately stored artifacts; temporary Colab paths may require adjustment after moving files.The saved model files are retained in the `models/` directory for deployment and inference, with corresponding copies in the MLflow artifact directories to preserve experiment traceability and model-version provenance.
 
+**Large Model File Access (Git LFS)**
+
+The trained Random Forest v1 and v2 models, including their corresponding MLflow model artifacts, are stored using Git Large File Storage (Git LFS). Although GitHub does not provide an inline preview of these binary files, they can be downloaded individually using the **View raw** option or retrieved by cloning the repository with Git LFS enabled. The saved models can be loaded for inference without retraining.
+
 
 ### 6.1 FastAPI Mock – Sample Request and Response
 Sample API request
