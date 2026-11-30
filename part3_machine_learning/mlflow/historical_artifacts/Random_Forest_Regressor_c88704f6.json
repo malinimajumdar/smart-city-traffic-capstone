@@ -1,0 +1,39 @@
+{
+    "model_name": "Random_Forest_Regressor",
+    "run_id": "c88704f6101b4070b84502db5ccbb5d1",
+    "experiment_id": "2",
+    "run_status": "FINISHED",
+    "tracking_type": "Retrospective historical results",
+    "parameters": {
+        "model_name": "Random_Forest_Regressor",
+        "random_seed": "42",
+        "split_method": "chronological"
+    },
+    "metrics": {
+        "mae": 223.9022,
+        "rmse": 381.3971,
+        "r2": 0.9627,
+        "negative_predictions": 0.0
+    },
+    "tags": {
+        "mlflow.user": "root",
+        "mlflow.source.name": "fileId=1cAeVYZ314FOvsbYCqm7XVl2_1ledHSTU",
+        "mlflow.source.type": "NOTEBOOK",
+        "mlflow.runName": "Random_Forest_Regressor_Historical",
+        "task": "traffic_volume_regression",
+        "source_task": "Part3_Task1",
+        "record_type": "retrospective_import",
+        "training_executed_in_this_run": "false",
+        "dataset": "traffic_clean.csv",
+        "target": "traffic_volume",
+        "test_period": "2018-01_to_2018-09",
+        "metric_units": "vehicles_per_hour"
+    },
+    "limitations": [
+        "Original model training was performed outside MLflow.",
+        "Metrics were retrospectively registered.",
+        "Original trained model files are not attached.",
+        "Original notebooks and cleaned data are required for full reproducibility.",
+        "Task 1 and Task 3 regression test populations differ."
+    ]
+}

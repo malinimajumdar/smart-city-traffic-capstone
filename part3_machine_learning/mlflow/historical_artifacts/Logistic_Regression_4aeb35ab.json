@@ -1,0 +1,45 @@
+{
+    "model_name": "Logistic_Regression",
+    "run_id": "4aeb35ab4fd64f49a7502c6193c85882",
+    "experiment_id": "1",
+    "run_status": "FINISHED",
+    "tracking_type": "Retrospective historical results",
+    "parameters": {
+        "model_name": "Logistic_Regression",
+        "random_seed": "42",
+        "split_method": "chronological"
+    },
+    "metrics": {
+        "accuracy": 0.9581,
+        "precision": 0.7251,
+        "recall": 0.9916,
+        "f1_score": 0.8377,
+        "roc_auc": 0.9936,
+        "pr_auc": 0.9327,
+        "true_negative": 5552.0,
+        "false_positive": 268.0,
+        "false_negative": 6.0,
+        "true_positive": 707.0
+    },
+    "tags": {
+        "mlflow.user": "root",
+        "mlflow.source.name": "fileId=1cAeVYZ314FOvsbYCqm7XVl2_1ledHSTU",
+        "mlflow.source.type": "NOTEBOOK",
+        "mlflow.runName": "Logistic_Regression_Historical",
+        "task": "supervised_classification",
+        "source_task": "Part3_Task1",
+        "record_type": "retrospective_import",
+        "training_executed_in_this_run": "false",
+        "target": "high_risk_proxy",
+        "dataset": "traffic_clean.csv",
+        "test_period": "2018-01_to_2018-09",
+        "target_limitation": "weather_derived_proxy_not_accidents"
+    },
+    "limitations": [
+        "Original model training was performed outside MLflow.",
+        "Metrics were retrospectively registered.",
+        "Original trained model files are not attached.",
+        "Original notebooks and cleaned data are required for full reproducibility.",
+        "Task 1 and Task 3 regression test populations differ."
+    ]
+}

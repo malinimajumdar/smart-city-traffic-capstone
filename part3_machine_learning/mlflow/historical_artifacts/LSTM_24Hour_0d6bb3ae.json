@@ -1,0 +1,48 @@
+{
+    "model_name": "LSTM_24Hour",
+    "run_id": "0d6bb3ae665c4791a83fbd4d5205c511",
+    "experiment_id": "3",
+    "run_status": "FINISHED",
+    "tracking_type": "Retrospective historical results",
+    "parameters": {
+        "model_name": "LSTM_24Hour",
+        "random_seed": "42",
+        "split_method": "chronological",
+        "test_observations": "6223",
+        "lookback_hours": "24",
+        "input_features": "11",
+        "lstm_units": "32",
+        "training_epochs": "10",
+        "train_sequences": "14388",
+        "validation_sequences": "8212"
+    },
+    "metrics": {
+        "mae": 221.71,
+        "rmse": 302.43,
+        "r2": 0.9766,
+        "negative_predictions": 7.0
+    },
+    "tags": {
+        "mlflow.user": "root",
+        "mlflow.source.name": "fileId=1cAeVYZ314FOvsbYCqm7XVl2_1ledHSTU",
+        "mlflow.source.type": "NOTEBOOK",
+        "mlflow.runName": "LSTM_24Hour_Historical",
+        "task": "next_hour_traffic_regression",
+        "source_task": "Part3_Task3",
+        "record_type": "retrospective_import",
+        "training_executed_in_this_run": "false",
+        "dataset": "traffic_clean.csv",
+        "target": "next_hour_traffic_volume",
+        "test_period": "2018-01_to_2018-09",
+        "test_population": "valid_24_hour_sequences",
+        "metric_units": "vehicles_per_hour",
+        "model_role": "primary_deep_learning_model"
+    },
+    "limitations": [
+        "Original model training was performed outside MLflow.",
+        "Metrics were retrospectively registered.",
+        "Original trained model files are not attached.",
+        "Original notebooks and cleaned data are required for full reproducibility.",
+        "Task 1 and Task 3 regression test populations differ."
+    ]
+}

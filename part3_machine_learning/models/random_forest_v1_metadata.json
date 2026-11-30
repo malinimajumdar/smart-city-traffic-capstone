@@ -1,0 +1,48 @@
+{
+    "model_name": "Random_Forest_Traffic_Regressor",
+    "version": "v1",
+    "description": "Task 1 configuration reproduced",
+    "parameters": {
+        "n_estimators": 100,
+        "max_depth": 15,
+        "min_samples_leaf": 2,
+        "random_state": 42,
+        "n_jobs": -1
+    },
+    "features": [
+        "hour",
+        "day_of_week",
+        "month",
+        "is_weekend",
+        "hour_sin",
+        "hour_cos",
+        "dow_sin",
+        "dow_cos",
+        "is_holiday",
+        "temp_c",
+        "rain_1h",
+        "snow_1h",
+        "clouds_all",
+        "weather_Clear",
+        "weather_Clouds",
+        "weather_Drizzle",
+        "weather_Fog",
+        "weather_Haze",
+        "weather_Mist",
+        "weather_Rain",
+        "weather_Smoke",
+        "weather_Snow",
+        "weather_Squall",
+        "weather_Thunderstorm"
+    ],
+    "feature_count": 24,
+    "train_rows": 34042,
+    "test_rows": 6533,
+    "split_date": "2018-01-01",
+    "metrics": {
+        "mae": 223.9011120068147,
+        "rmse": 381.4030344290807,
+        "r2": 0.9626854424826803,
+        "negative_predictions": 0
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "model_name": "Gradient_Boosted_SHAP_Comparator",
+    "run_id": "869c6d4839a549bca1692d4083160bfb",
+    "experiment_id": "3",
+    "run_status": "FINISHED",
+    "tracking_type": "Retrospective historical results",
+    "parameters": {
+        "model_name": "Gradient_Boosted_SHAP_Comparator",
+        "random_seed": "42",
+        "split_method": "chronological",
+        "test_observations": "6223",
+        "input_features": "18"
+    },
+    "metrics": {
+        "mae": 167.57,
+        "rmse": 250.47,
+        "r2": 0.9839
+    },
+    "tags": {
+        "mlflow.user": "root",
+        "mlflow.source.name": "fileId=1cAeVYZ314FOvsbYCqm7XVl2_1ledHSTU",
+        "mlflow.source.type": "NOTEBOOK",
+        "mlflow.runName": "Gradient_Boosted_SHAP_Comparator_Historical",
+        "task": "next_hour_traffic_regression",
+        "source_task": "Part3_Task3",
+        "record_type": "retrospective_import",
+        "training_executed_in_this_run": "false",
+        "dataset": "traffic_clean.csv",
+        "target": "next_hour_traffic_volume",
+        "test_period": "2018-01_to_2018-09",
+        "test_population": "valid_24_hour_sequences",
+        "metric_units": "vehicles_per_hour",
+        "model_role": "SHAP_explainability_comparator",
+        "explainability_method": "SHAP"
+    },
+    "limitations": [
+        "Original model training was performed outside MLflow.",
+        "Metrics were retrospectively registered.",
+        "Original trained model files are not attached.",
+        "Original notebooks and cleaned data are required for full reproducibility.",
+        "Task 1 and Task 3 regression test populations differ."
+    ]
+}
