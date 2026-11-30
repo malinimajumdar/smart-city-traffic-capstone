@@ -1,0 +1,6 @@
+Scenario,Day Type,Preferred Hour,Recommended Hour,Historical Reduction %,RF Preferred Volume,RF Recommended Volume,RF Reduction %,Model Agreement,Status
+Weekday_Clear,Weekday,8,19,38.69,5728.12,3210.54,43.95,SUPPORTS,PASS
+Weekday_Clouds,Weekday,8,19,39.27,5824.98,3343.34,42.6,SUPPORTS,PASS
+Weekday_Rain,Weekday,8,19,41.78,5604.42,3300.08,41.12,SUPPORTS,PASS
+Weekend_Clear,Weekend,8,7,32.23,2036.71,1893.39,7.04,SUPPORTS,PASS
+Weekend_Clouds,Weekend,8,7,31.29,1798.38,1202.99,33.11,SUPPORTS,PASS

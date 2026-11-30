@@ -1,0 +1,21 @@
+Component,Validation,Result,Details
+File integrity,Random Forest v1 model,PASS,/content/part3_task6_mlops/models/random_forest_v1.joblib
+File integrity,Random Forest v2 model,PASS,/content/part3_task6_mlops/models/random_forest_v2.joblib
+File integrity,Random Forest v1 metadata,PASS,/content/part3_task6_mlops/models/random_forest_v1_metadata.json
+File integrity,Random Forest v2 metadata,PASS,/content/part3_task6_mlops/models/random_forest_v2_metadata.json
+File integrity,MLflow database,PASS,/content/part3_task6_mlops/mlflow/mlflow_task6.db
+File integrity,FastAPI application,PASS,/content/part3_task6_mlops/deployment/app.py
+File integrity,Monitoring results,PASS,/content/part3_task6_mlops/monitoring/prediction_drift_results.csv
+File integrity,Monitoring configuration,PASS,/content/part3_task6_mlops/monitoring/monitoring_config.json
+File integrity,Alerting dashboard,PASS,/content/part3_task6_mlops/monitoring/monitoring_alert_dashboard.png
+Model versioning,Random Forest v1 reload,PASS,"Model reload successful; metadata keys: ['model_name', 'version', 'description', 'parameters', 'features', 'feature_count', 'train_rows', 'test_rows', 'split_date', 'metrics']"
+Model versioning,Random Forest v2 reload,PASS,"Model reload successful; metadata keys: ['model_name', 'version', 'description', 'parameters', 'features', 'feature_count', 'train_rows', 'test_rows', 'split_date', 'metrics']"
+MLflow tracking,Historical experiments,PASS,"['Default', 'Part3_Task1_Supervised_Classification', 'Part3_Task1_Traffic_Regression', 'Part3_Task3_Deep_Learning_Regression', 'Part3_Task6_Random_Forest_Versioning']"
+MLflow tracking,Historical runs,PASS,Runs found: 6
+MLflow versioning,Registered model versions,PASS,"Versions found: [2, 1]"
+MLflow tracking,Task 6 experiment runs,PASS,Runs found: 2
+MLflow tracking,Task 6 parameters and metrics,PASS,Checked logged parameters and metrics
+Deployment,FastAPI source syntax,PASS,Application source compiles successfully
+Monitoring and alerting,Normal monitoring status,PASS,PASS / Normal
+Monitoring and alerting,Simulated drift alert,PASS,ALERT / Requires investigation
+Monitoring and alerting,Drift exceeds threshold,PASS,Drift MAE=617.57; threshold=395.30

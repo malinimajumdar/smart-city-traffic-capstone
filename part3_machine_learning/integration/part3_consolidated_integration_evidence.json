@@ -1,0 +1,193 @@
+{
+  "project": "NUS Smart City Traffic Intelligence",
+  "component": "Part 3 Integration",
+  "integration_status": "PASS",
+  "model": {
+    "name": "Random_Forest_Traffic_Regressor",
+    "version": "v1",
+    "feature_count": 24,
+    "train_rows": 34042,
+    "test_rows": 6533,
+    "metrics": {
+      "mae": 223.9011120068147,
+      "rmse": 381.4030344290807,
+      "r2": 0.9626854424826803,
+      "negative_predictions": 0
+    }
+  },
+  "prediction_recommendation": {
+    "status": "PASS",
+    "model_version": "v1",
+    "scenario_date": "2018-06-18",
+    "weather": "Clouds",
+    "preferred_hour": 8,
+    "recommended_hour": 19,
+    "historical_recommended_volume": 3324.5,
+    "historical_reduction_pct": 39.64,
+    "predicted_preferred_volume": 5734.93,
+    "predicted_recommended_volume": 3226.44,
+    "predicted_difference": 2508.49,
+    "predicted_reduction_pct": 43.74
+  },
+  "scenario_validation": {
+    "scenarios_tested": 5,
+    "results": [
+      {
+        "Scenario": "Weekday_Clear",
+        "Day Type": "Weekday",
+        "Preferred Hour": 8,
+        "Recommended Hour": 19,
+        "Historical Reduction %": 38.69,
+        "RF Preferred Volume": 5728.12,
+        "RF Recommended Volume": 3210.54,
+        "RF Reduction %": 43.95,
+        "Model Agreement": "SUPPORTS",
+        "Status": "PASS"
+      },
+      {
+        "Scenario": "Weekday_Clouds",
+        "Day Type": "Weekday",
+        "Preferred Hour": 8,
+        "Recommended Hour": 19,
+        "Historical Reduction %": 39.27,
+        "RF Preferred Volume": 5824.98,
+        "RF Recommended Volume": 3343.34,
+        "RF Reduction %": 42.6,
+        "Model Agreement": "SUPPORTS",
+        "Status": "PASS"
+      },
+      {
+        "Scenario": "Weekday_Rain",
+        "Day Type": "Weekday",
+        "Preferred Hour": 8,
+        "Recommended Hour": 19,
+        "Historical Reduction %": 41.78,
+        "RF Preferred Volume": 5604.42,
+        "RF Recommended Volume": 3300.08,
+        "RF Reduction %": 41.12,
+        "Model Agreement": "SUPPORTS",
+        "Status": "PASS"
+      },
+      {
+        "Scenario": "Weekend_Clear",
+        "Day Type": "Weekend",
+        "Preferred Hour": 8,
+        "Recommended Hour": 7,
+        "Historical Reduction %": 32.23,
+        "RF Preferred Volume": 2036.71,
+        "RF Recommended Volume": 1893.39,
+        "RF Reduction %": 7.04,
+        "Model Agreement": "SUPPORTS",
+        "Status": "PASS"
+      },
+      {
+        "Scenario": "Weekend_Clouds",
+        "Day Type": "Weekend",
+        "Preferred Hour": 8,
+        "Recommended Hour": 7,
+        "Historical Reduction %": 31.29,
+        "RF Preferred Volume": 1798.38,
+        "RF Recommended Volume": 1202.99,
+        "RF Reduction %": 33.11,
+        "Model Agreement": "SUPPORTS",
+        "Status": "PASS"
+      }
+    ]
+  },
+  "explainability": {
+    "method": "Tree SHAP",
+    "explained_model": "RF v1 traffic-volume regressor",
+    "explained_hours": [
+      "08:00",
+      "19:00"
+    ],
+    "feature_count": 24,
+    "top_features": [
+      "hour_cos",
+      "hour",
+      "hour_sin",
+      "is_weekend",
+      "day_of_week"
+    ]
+  },
+  "mlflow": {
+    "version_runs_verified": 2,
+    "runs": [
+      {
+        "run_uuid": "d9ad15017eb64f58b2ff0cfa63610390",
+        "experiment_id": 4,
+        "experiment_name": "Part3_Task6_Random_Forest_Versioning",
+        "status": "FINISHED",
+        "start_time": 1795335357441,
+        "max_depth": 15,
+        "min_samples_leaf": 2,
+        "n_estimators": 100,
+        "n_jobs": -1,
+        "random_state": 42,
+        "mae": 223.9011120068147,
+        "negative_predictions": 0.0,
+        "r2": 0.9626854424826804,
+        "rmse": 381.4030344290807
+      },
+      {
+        "run_uuid": "d642fb6ef3064812b2b8639883783660",
+        "experiment_id": 4,
+        "experiment_name": "Part3_Task6_Random_Forest_Versioning",
+        "status": "FINISHED",
+        "start_time": 1795335357612,
+        "max_depth": 18,
+        "min_samples_leaf": 2,
+        "n_estimators": 150,
+        "n_jobs": -1,
+        "random_state": 42,
+        "mae": 227.0324840332821,
+        "negative_predictions": 0.0,
+        "r2": 0.9622410990880068,
+        "rmse": 383.6671960105234
+      }
+    ]
+  },
+  "monitoring": {
+    "type": "prediction_error_drift",
+    "simulation_only": true,
+    "results": [
+      {
+        "Scenario": "Reference period",
+        "Observations": 3266,
+        "MAE": 263.5321393620319,
+        "Threshold": 395.2982090430479,
+        "Status": "REFERENCE",
+        "Verified_Decision": "REFERENCE",
+        "Model_Version": "v1",
+        "Monitoring_Type": "prediction_error_drift"
+      },
+      {
+        "Scenario": "Unmodified monitoring period",
+        "Observations": 3267,
+        "MAE": 184.2822153609196,
+        "Threshold": 395.2982090430479,
+        "Status": "PASS / Normal",
+        "Verified_Decision": "PASS",
+        "Model_Version": "v1",
+        "Monitoring_Type": "prediction_error_drift"
+      },
+      {
+        "Scenario": "Simulated prediction drift",
+        "Observations": 3267,
+        "MAE": 617.5675391974979,
+        "Threshold": 395.2982090430479,
+        "Status": "ALERT / Requires investigation",
+        "Verified_Decision": "ALERT",
+        "Model_Version": "v1",
+        "Monitoring_Type": "prediction_error_drift"
+      }
+    ]
+  },
+  "limitations": [
+    "Single-corridor historical traffic dataset",
+    "Travel-window ranking follows original Task 5 historical method",
+    "RF predictions provide additional validation of recommendations",
+    "Monitoring is simulated, not a live production service",
+    "No real accident outcomes are predicted"
+  ]
+}

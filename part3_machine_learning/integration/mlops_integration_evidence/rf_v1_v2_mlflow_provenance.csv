@@ -1,0 +1,3 @@
+run_uuid,experiment_id,experiment_name,status,start_time,max_depth,min_samples_leaf,n_estimators,n_jobs,random_state,mae,negative_predictions,r2,rmse
+d9ad15017eb64f58b2ff0cfa63610390,4,Part3_Task6_Random_Forest_Versioning,FINISHED,1795335357441,15,2,100,-1,42,223.9011120068147,0.0,0.9626854424826803,381.4030344290807
+d642fb6ef3064812b2b8639883783660,4,Part3_Task6_Random_Forest_Versioning,FINISHED,1795335357612,18,2,150,-1,42,227.03248403328212,0.0,0.9622410990880069,383.6671960105234

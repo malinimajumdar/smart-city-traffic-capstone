@@ -1,0 +1,4 @@
+Scenario,Observations,MAE,Threshold,Status,Verified_Decision,Model_Version,Monitoring_Type
+Reference period,3266,263.5321393620319,395.2982090430479,REFERENCE,REFERENCE,v1,prediction_error_drift
+Unmodified monitoring period,3267,184.2822153609196,395.2982090430479,PASS / Normal,PASS,v1,prediction_error_drift
+Simulated prediction drift,3267,617.5675391974979,395.2982090430479,ALERT / Requires investigation,ALERT,v1,prediction_error_drift

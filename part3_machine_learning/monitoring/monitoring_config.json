@@ -1,0 +1,10 @@
+{
+    "model_version": "v1",
+    "monitoring_type": "prediction_error_drift",
+    "reference_observations": 3266,
+    "monitoring_observations": 3267,
+    "alert_multiplier": 1.5,
+    "alert_threshold_mae": 395.29820904304785,
+    "simulated_prediction_bias": 600.0,
+    "simulation_only": true
+}
